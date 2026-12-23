@@ -1,0 +1,1688 @@
+<!doctype html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10374b">
+<meta name="description" content="AP7 Ikatlong Termino, Ikalawang Linggo — Interactive Practice sa pagkabansa, ekonomiya, kultura at lipunan.">
+<title>AP7 Term 3 Week 2 | Interactive Practice</title>
+<style>
+:root{--deep:#10374b;--deep2:#174e5c;--sea:#078d89;--seaDark:#00726e;--coral:#e66c52;--yellow:#f8c663;--bg:#f1f8f7;--paper:#fff;--ink:#173646;--muted:#5e7884;--line:#d7e7e8;--mint:#e0f5f0;--shadow:0 14px 44px #17475a12;--good:#087545;--bad:#af3546}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.55}
+button,input,a{font:inherit} button{cursor:pointer} button:disabled{cursor:default;opacity:.7} a{color:inherit}
+.hidden{display:none!important} .container{max-width:1150px;margin:auto;padding-left:22px;padding-right:22px}
+.topbar{background:#fff;border-bottom:1px solid var(--line)}
+.topbar .container{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:76px}
+.logo{display:flex;gap:13px;align-items:center;text-decoration:none}
+.logo-mark{display:grid;place-items:center;width:48px;height:48px;background:var(--deep);border-radius:15px;color:#e9faf5;font-size:1rem;font-weight:950;box-shadow:inset -7px -7px 0 #ffffff14}
+.logo-copy strong{display:block;font-weight:900;letter-spacing:.06em;font-size:.88rem}.logo-copy small{display:block;color:var(--muted);font-size:.72rem;font-weight:700;letter-spacing:.04em}
+.nav-button{background:#e9f4f2;border:1px solid #cee4e2;border-radius:12px;color:var(--seaDark);font-weight:800;padding:10px 15px}
+.nav-button:hover{background:#d9eeeb}
+main{padding-top:24px;padding-bottom:54px}
+.hero{border-radius:27px;overflow:hidden;position:relative;background:linear-gradient(112deg,#10374b 0%,#126b71 100%);color:#fff;box-shadow:0 23px 50px #0c3e4e23;display:grid;grid-template-columns:1.5fr .8fr;min-height:280px}
+.hero-copy{padding:clamp(26px,4vw,50px);position:relative;z-index:2}
+.kicker{font-size:.77rem;color:#bff0e8;font-weight:900;letter-spacing:.17em;text-transform:uppercase}
+h1{font-size:clamp(2.2rem,4.6vw,4.3rem);margin:11px 0 14px;line-height:1.08;letter-spacing:-.047em;font-weight:930;max-width:800px}
+h1 span{color:#a5f0df}.hero-desc{color:#e4f5f1;font-size:1rem;max-width:550px;margin:0}
+.hero-decoration{position:relative;isolation:isolate;min-height:250px;display:flex;align-items:center;justify-content:center}
+.hero-decoration:before{content:"";position:absolute;width:290px;height:290px;border:1px solid #bce4d64f;border-radius:50%;box-shadow:0 0 0 37px #ffffff06,0 0 0 76px #ffffff04}
+.hero-decoration:after{content:"";position:absolute;width:160px;height:160px;border:24px solid #f8c66340;border-radius:38px;transform:rotate(28deg)}
+.hero-no{position:relative;z-index:1;font-size:clamp(5.7rem,12vw,9rem);font-weight:950;color:white;line-height:1;text-shadow:0 12px 28px #052e3755;letter-spacing:-.09em}
+.hero-no small{display:block;font-size:.72rem;letter-spacing:.25em;text-align:center;color:#bff0e8;margin-top:8px}
+.section-top{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:32px 0 18px}
+.section-top h2{margin:0;font-size:1.65rem;letter-spacing:-.037em;line-height:1.2}.section-top p{margin:4px 0 0;font-size:.9rem;color:var(--muted)}
+.namefield{display:flex;align-items:center;gap:10px;font-size:.84rem;font-weight:800;white-space:nowrap;color:#4b6a74}
+input{max-width:100%;width:220px;padding:11px 13px;border-radius:11px;border:1px solid #c6ddda;background:white;color:var(--ink)}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #ffb76d;outline-offset:3px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.lesson-card{background:white;border:1px solid #d9eae9;border-radius:20px;padding:25px 24px;position:relative;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;min-height:255px}
+.lesson-card:before{content:"";position:absolute;inset:0 0 auto;height:7px;background:var(--accent)}
+.lesson-card:last-child{grid-column:1/-1;min-height:228px}
+.lesson-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.day-pill{background:var(--tint);color:var(--accent);font-size:.75rem;letter-spacing:.075em;font-weight:950;padding:7px 12px;border-radius:999px;text-transform:uppercase}
+.day-symbol{font-size:1.3rem;color:var(--accent);line-height:1}
+.lesson-card h3{font-size:clamp(1.25rem,2vw,1.49rem);font-weight:880;line-height:1.32;letter-spacing:-.025em;margin:19px 0 8px;max-width:780px}
+.lesson-card .sub{margin:0;color:var(--muted);font-size:.89rem}
+.lesson-actions{margin-top:auto;display:flex;gap:10px;padding-top:23px;flex-wrap:wrap}
+.action{border:0;display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:12px;padding:11px 15px;text-decoration:none;font-weight:850;font-size:.9rem;transition:transform .13s,box-shadow .13s;line-height:1.3}
+.action:not(:disabled):hover{transform:translateY(-2px);box-shadow:0 7px 18px #20434b20}
+.action.start{background:var(--deep);color:white;flex:1;min-width:190px}
+.action.youtube{background:#fce9e6;color:#b84233;flex:1;min-width:150px}
+.action.missing{background:#f0f4f5;color:#7c9099;flex:1;min-width:150px;cursor:default}
+.action.secondary{background:#e5f4ef;color:var(--seaDark)}
+.action.outline{background:white;border:1px solid #bcd3d4;color:var(--deep)}
+.action.danger{background:#fff0ee;color:#aa3f4e}
+.small-status{font-size:.78rem;color:var(--muted);margin:13px 0 0}
+.work{max-width:905px;margin:12px auto 0}
+.panel{background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:clamp(20px,4vw,38px)}
+.panel-head{display:flex;align-items:start;justify-content:space-between;gap:16px}
+.eyelabel{color:var(--seaDark);background:#e3f5f0;display:inline-block;font-size:.76rem;font-weight:900;letter-spacing:.08em;border-radius:100px;padding:6px 11px}
+.panel h2{font-size:clamp(1.3rem,2.6vw,1.95rem);line-height:1.27;margin:11px 0 0;letter-spacing:-.034em}
+.quiz-stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:19px;color:#476473;font-size:.82rem}
+.quiz-stats span{background:#f0f6f7;padding:8px 11px;border-radius:10px}.quiz-stats b{color:var(--deep);font-variant-numeric:tabular-nums}
+.track{height:10px;background:#e5f0f1;overflow:hidden;border-radius:100px;margin:22px 0 26px}
+.track-fill{height:100%;width:0;background:linear-gradient(90deg,var(--sea),#63c9bb,var(--yellow));transition:width .18s}
+.kind{font-size:.76rem;color:#d16a4d;font-weight:950;letter-spacing:.12em;margin-bottom:12px}
+.question{font-size:clamp(1.13rem,2.2vw,1.37rem);font-weight:790;margin:0 0 22px;white-space:pre-wrap;line-height:1.57}
+.choices{display:grid;gap:10px}
+.choice{display:flex;gap:14px;align-items:flex-start;text-align:left;width:100%;padding:14px 16px;background:#fff;border:1.5px solid #cfe1e3;border-radius:13px;color:#29475a;font-weight:630;line-height:1.45}
+.choice:not(:disabled):hover{background:#f0fbf8;border-color:#52b5a8}
+.letter{flex:0 0 29px;height:29px;border-radius:9px;background:#eaf3f5;display:grid;place-items:center;font-weight:950;color:#2f7782}
+.choice.correct{border-color:#52a477;background:#e5f7ee;color:#0d653d}.choice.correct .letter{background:#b7e8cb;color:#0e6840}
+.choice.incorrect{border-color:#de7f8b;background:#fff0f0;color:#8b3040}.choice.incorrect .letter{background:#ffd0d5;color:#8b3040}
+.feedback{padding:14px 16px;border-radius:12px;margin-top:15px;font-size:.93rem}.feedback.good{background:#e6f7ef;color:#11643c}.feedback.bad{background:#fff0f1;color:#8d3244}
+.nextwrap{margin-top:17px;display:flex;justify-content:flex-end}
+.result-score{display:flex;align-items:center;gap:13px;flex-wrap:wrap;margin:21px 0}.score{font-size:clamp(3rem,8vw,5.1rem);color:var(--deep);font-weight:950;letter-spacing:-.07em;line-height:1.1}
+.pill{background:#e9f4f5;color:#426575;padding:8px 12px;border-radius:100px;font-size:.82rem;font-weight:800}
+.result-actions{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.review-row{background:#fff5f2;border-left:4px solid #e87d66;padding:12px 15px;border-radius:0 10px 10px 0;margin:12px 0;font-size:.88rem}.review-row p{margin:5px 0}.review-row .answer{color:#096b51}
+.dashstats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:21px 0}
+.stat{background:#f0f7f6;border-radius:13px;padding:12px 15px}.stat strong{display:block;color:var(--deep);font-size:1.65rem}.stat small{color:var(--muted)}
+.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;min-width:690px;font-size:.83rem}th,td{text-align:left;padding:11px 10px;border-bottom:1px solid #e0ebeb;vertical-align:top}th{background:#eef5f5;color:#385863}
+.dash-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+footer{text-align:center;padding:5px 15px 27px;font-size:.8rem;color:#728c95}
+@media(max-width:850px){.hero{grid-template-columns:1fr}.hero-decoration{display:none}.section-top{align-items:start;flex-direction:column}}
+@media(max-width:660px){.cards{grid-template-columns:1fr}.lesson-card:last-child{grid-column:auto}.container{padding:0 14px}.hero-copy{padding:30px 25px}.panel-head{flex-direction:column}.lesson-actions{flex-direction:column}.action{flex:unset!important}.namefield{width:100%;justify-content:space-between}input{flex:1;min-width:0}.topbar .container{gap:8px}.logo-copy strong{font-size:.76rem}.nav-button{font-size:.78rem;padding:9px}.dashstats{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="container"><a href="#" id="brandHome" class="logo"><span class="logo-mark">AP7</span><span class="logo-copy"><strong>ARALING PANLIPUNAN 7</strong><small>IKATLONG TERMINO · IKALAWANG LINGGO</small></span></a><button id="dashboardNav" class="nav-button" type="button">▥ Progress Dashboard</button></div></header>
+<main class="container">
+  <section id="home">
+    <div class="hero"><div class="hero-copy"><div class="kicker">AP7 · Interactive Practice · Linggo 02</div><h1>Hamon ng <span>Pagkabansa</span></h1><p class="hero-desc">Suriin ang mahahalagang usapin sa ekonomiya, kultura, pagkakapantay-pantay at makabuluhang pakikilahok.</p></div><div class="hero-decoration" aria-hidden="true"><div class="hero-no">05<small>ARAW</small></div></div></div>
+    <div class="section-top"><div><h2>Piliin ang araw ng aralin</h2><p>Video lesson at interactive practice para sa bawat paksa.</p></div><label class="namefield">Pangalan <input id="studentName" type="text" maxlength="100" placeholder="Opsyonal na pangalan" autocomplete="name"></label></div>
+    <div class="cards" id="dayCards"></div>
+  </section>
+  <section id="quiz" class="hidden work" aria-label="Interactive Practice"><div class="panel"><div class="panel-head"><div><span class="eyelabel" id="quizBadge">INTERACTIVE PRACTICE</span><h2 id="quizTitle"></h2></div><button class="action outline" id="quitBtn">← Mga Araw</button></div><div class="quiz-stats"><span>Tanong <b id="itemCount">1 / 25</b></span><span>⏱ Kabuoan <b id="totalClock">00:00</b></span><span>Oras sa tanong <b id="itemClock">00:00</b></span></div><div class="track" id="progressTrack" role="progressbar" aria-label="Progreso" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="track-fill" id="progressFill"></div></div><div class="kind" id="questionKind"></div><p class="question" id="questionText"></p><div class="choices" id="choices"></div><div id="feedback" role="status" aria-live="polite"></div><div id="nextWrap" class="nextwrap hidden"><button id="nextBtn" class="action start">Susunod →</button></div></div></section>
+  <section id="result" class="hidden work"><div class="panel"><span class="eyelabel">TAPOS NA ANG PAGSUBOK</span><h2 id="resultTitle"></h2><div class="result-score"><strong class="score" id="resultScore"></strong><span class="pill" id="resultPercent"></span><span class="pill" id="resultTime"></span></div><p id="resultMessage"></p><div class="result-actions"><button class="action start" id="againBtn">↻ Bagong Random Attempt</button><button class="action secondary" id="wrongBtn">Ulitin ang Mali</button><button class="action outline" id="resultHomeBtn">Mga Araw</button></div><div id="wrongAnswers"></div></div></section>
+  <section id="dashboard" class="hidden work"><div class="panel"><div class="panel-head"><div><span class="eyelabel">PROGRESS TRACKER</span><h2>Talaan ng mga Pagsubok</h2></div><button class="action outline" id="dashHomeBtn">← Mga Araw</button></div><p id="dashName"></p><div class="dashstats" id="dashSummary"></div><div class="table-wrap"><table><thead><tr><th>Araw</th><th>Uri</th><th>Latest</th><th>Best</th><th>Attempts</th><th>Average</th><th>Oras</th><th>Mag-review</th></tr></thead><tbody id="dashRows"></tbody></table></div><div class="dash-actions"><button class="action start" id="downloadBtn">↓ Download CSV</button><button class="action danger" id="resetBtn">I-reset ang Progreso</button></div></div></section>
+</main>
+<footer>AP7 · Ikatlong Termino · Ikalawang Linggo · Interactive Practice</footer>
+<script>
+// AP7 TERM 3 WEEK 2 — QUESTION BANK
+const BANK = {
+  "d1": {
+  "title": "Neokolonyalismo at Foreign Debt",
+  "subtitle": "Soberanya, kasunduan at utang panlabas",
+  "video": "https://youtu.be/Rq92_Mp_9bE",
+  "practice": [
+    {
+      "q": "Hindi tuwirang pangingibabaw sa isang malayang bansa.",
+      "answer": "NEOKOLONYALISMO",
+      "kind": "PAGKILALA",
+      "options": [
+        "NEOKOLONYALISMO",
+        "KOLONYALISMO",
+        "OFFSHORING",
+        "DEBT CYCLE"
+      ]
+    },
+    {
+      "q": "Tuwirang pamamahala ng dayuhang kapangyarihan sa teritoryo.",
+      "answer": "KOLONYALISMO",
+      "kind": "PAGKILALA",
+      "options": [
+        "KOLONYALISMO",
+        "MULTINATIONAL CORPORATIONS (MNCs)",
+        "FOREIGN DEBT",
+        "SOBERANYA"
+      ]
+    },
+    {
+      "q": "Mga kumpanyang may operasyon sa higit sa isang bansa.",
+      "answer": "MULTINATIONAL CORPORATIONS (MNCs)",
+      "kind": "PAGKILALA",
+      "options": [
+        "MULTINATIONAL CORPORATIONS (MNCs)",
+        "OFFSHORING",
+        "INTERES",
+        "DAYUHANG PAMUMUHUNAN"
+      ]
+    },
+    {
+      "q": "Paglilipat ng operasyon ng negosyo sa ibang bansa.",
+      "answer": "OFFSHORING",
+      "kind": "PAGKILALA",
+      "options": [
+        "OFFSHORING",
+        "FOREIGN DEBT",
+        "DEBT CYCLE",
+        "KALAKALAN"
+      ]
+    },
+    {
+      "q": "Utang sa mga nagpapautang na nasa labas ng bansa.",
+      "answer": "FOREIGN DEBT",
+      "kind": "PAGKILALA",
+      "options": [
+        "FOREIGN DEBT",
+        "INTERES",
+        "SOBERANYA",
+        "NEOKOLONYALISMO"
+      ]
+    },
+    {
+      "q": "Karagdagang halagang binabayaran sa paghiram.",
+      "answer": "INTERES",
+      "kind": "PAGKILALA",
+      "options": [
+        "INTERES",
+        "DEBT CYCLE",
+        "DAYUHANG PAMUMUHUNAN",
+        "KOLONYALISMO"
+      ]
+    },
+    {
+      "q": "Paulit-ulit na paghiram upang matugunan ang mga obligasyon sa utang.",
+      "answer": "DEBT CYCLE",
+      "kind": "PAGKILALA",
+      "options": [
+        "DEBT CYCLE",
+        "SOBERANYA",
+        "KALAKALAN",
+        "MULTINATIONAL CORPORATIONS (MNCs)"
+      ]
+    },
+    {
+      "q": "Karapatan ng bansa na pamahalaan ang sarili.",
+      "answer": "SOBERANYA",
+      "kind": "PAGKILALA",
+      "options": [
+        "SOBERANYA",
+        "DAYUHANG PAMUMUHUNAN",
+        "NEOKOLONYALISMO",
+        "OFFSHORING"
+      ]
+    },
+    {
+      "q": "Paglalagak ng puhunan mula sa ibang bansa.",
+      "answer": "DAYUHANG PAMUMUHUNAN",
+      "kind": "PAGKILALA",
+      "options": [
+        "DAYUHANG PAMUMUHUNAN",
+        "KALAKALAN",
+        "KOLONYALISMO",
+        "FOREIGN DEBT"
+      ]
+    },
+    {
+      "q": "Pagpapalitan ng mga produkto o serbisyo sa pagitan ng mga bansa.",
+      "answer": "KALAKALAN",
+      "kind": "PAGKILALA",
+      "options": [
+        "KALAKALAN",
+        "NEOKOLONYALISMO",
+        "MULTINATIONAL CORPORATIONS (MNCs)",
+        "INTERES"
+      ]
+    },
+    {
+      "q": "Isang bansa ang malaya sa papel ngunit napipilitang sumunod sa hindi patas na kondisyon ng isang dayuhang nagpapautang. Anong hamon ang ipinakikita?",
+      "answer": "Neokolonyalismo sa pamamagitan ng hindi patas na kasunduan",
+      "options": [
+        "Neokolonyalismo sa pamamagitan ng hindi patas na kasunduan",
+        "Ganap na pagkawala ng lahat ng ugnayang panlabas",
+        "Tuwirang paghirang ng gobernador na dayuhan",
+        "Pagbuwag sa lahat ng lokal na industriya"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Alin ang maaaring positibong ambag ng isang MNC na nagtatayo ng planta sa Pilipinas?",
+      "answer": "Paglikha ng trabaho at pagpasok ng bagong teknolohiya",
+      "options": [
+        "Paglikha ng trabaho at pagpasok ng bagong teknolohiya",
+        "Awtomatikong pag-alis ng lahat ng lokal na negosyo",
+        "Pagkawala ng pananagutan sa paggawa at kalikasan",
+        "Pagpigil sa lahat ng dayuhang pamumuhunan"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Bakit kailangang suriin ang pasahod at polusyon kahit maraming trabahong nalilikha ang isang MNC?",
+      "answer": "Dapat timbangin ang pakinabang at epekto sa tao at kalikasan",
+      "options": [
+        "Dapat timbangin ang pakinabang at epekto sa tao at kalikasan",
+        "Sapat nang sukatin ang bilang ng mga dayuhang opisyal",
+        "Hindi na kailangang pag-aralan ang kondisyon ng paggawa",
+        "Dapat ipagpalagay na walang epekto ang pagdami ng trabaho"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Alin ang wastong daloy ng debt cycle ayon sa aralin?",
+      "answer": "Paghiram → hirap sa pagbabayad → muling paghiram → patuloy na pagkakautang",
+      "options": [
+        "Paghiram → hirap sa pagbabayad → muling paghiram → patuloy na pagkakautang",
+        "Paghiram → agarang pagbayad ng lahat → walang obligasyon → muling paghiram",
+        "Pag-impok → pamumuhunan → pagluluwas → pagkansela ng utang",
+        "Pagbebenta → pagkonsumo → paglago ng sahod → paglaho ng interes"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Ano ang maaaring mangyari kapag malaking bahagi ng pambansang badyet ang napupunta sa bayarin sa utang?",
+      "answer": "Mababawasan ang pondong maaaring ilaan sa mahahalagang serbisyo",
+      "options": [
+        "Mababawasan ang pondong maaaring ilaan sa mahahalagang serbisyo",
+        "Awtomatikong dadami ang mga paaralan at ospital",
+        "Mawawala ang lahat ng buwis sa mga mamamayan",
+        "Lahat ng pautang ay magiging donasyon"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Aling sitwasyon ang halimbawa ng offshoring?",
+      "answer": "Inilipat ng dayuhang kompanya ang bahagi ng operasyon nito sa Pilipinas",
+      "options": [
+        "Inilipat ng dayuhang kompanya ang bahagi ng operasyon nito sa Pilipinas",
+        "Nagpadala ng produktong Pilipino sa isang lokal na tindahan",
+        "Nagkaroon ng bagong opisina ang kompanya sa katabing barangay",
+        "Nangolekta ng buwis ang pamahalaan sa isang pabrika"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Bakit mahalagang ihambing ang interes at haba ng panahon ng pagbabayad bago tumanggap ng foreign debt?",
+      "answer": "Nakaaapekto ang mga ito sa kabuoang obligasyon at kakayahang magbayad",
+      "options": [
+        "Nakaaapekto ang mga ito sa kabuoang obligasyon at kakayahang magbayad",
+        "Tinutukoy lamang ng mga ito ang pangalan ng nagpapautang",
+        "Wala itong kaugnayan sa gastusin ng pamahalaan",
+        "Nangangahulugang awtomatikong libre ang proyekto"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Alin ang pinakaangkop na pagsusuri tungkol sa dayuhang pautang?",
+      "answer": "Maaari itong makatulong kung patas ang kondisyon at produktibo ang paggamit",
+      "options": [
+        "Maaari itong makatulong kung patas ang kondisyon at produktibo ang paggamit",
+        "Lahat ng dayuhang pautang ay awtomatikong neokolonyalismo",
+        "Walang utang na maaaring gamitin sa kalusugan o edukasyon",
+        "Hindi kailangang suriin ang pakinabang ng pinopondohang proyekto"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "May alok na pautang para sa tulay na makatutulong sa mga magsasaka. Ano ang dapat unang suriin ng mga pinuno?",
+      "answer": "Pakinabang, interes, kondisyon at pangmatagalang kakayahang magbayad",
+      "options": [
+        "Pakinabang, interes, kondisyon at pangmatagalang kakayahang magbayad",
+        "Kung sino ang may pinakamakukulay na anunsiyo",
+        "Kung mas sikat ang nagpapautang kaysa sa ibang bansa",
+        "Kung gaano karami ang larawan ng proyekto sa internet"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Paano pinakamahusay na mapangangalagaan ang soberanya sa mga kasunduang pang-ekonomiya?",
+      "answer": "Tiyaking patas ang kasunduan at nananatiling may kalayaan sa pagpapasiya ang bansa",
+      "options": [
+        "Tiyaking patas ang kasunduan at nananatiling may kalayaan sa pagpapasiya ang bansa",
+        "Tanggapin ang anumang kondisyon upang makakuha agad ng pera",
+        "Ibigay sa dayuhan ang lahat ng pasiya sa likas na yaman",
+        "Ituring na mas mahalaga ang interes ng nagpapautang kaysa mamamayan"
+      ],
+      "kind": "PAGSUSURI"
+    }
+  ],
+  "final": [
+    {
+      "q": "Malaya ang bansa ngunit may kasunduan na nagbibigay sa dayuhang bansa ng labis na kontrol sa paggamit ng likas na yaman. Aling pagsusuri ang nagpapakita ng neokolonyalismo?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Napapalawak ang kalakalan dahil sa pagdami ng mga kasunduan.",
+        "Nalilimitahan ang pagpapasiya dahil sa hindi patas na kondisyon.",
+        "Napauunlad ang industriya dahil sa pagpasok ng puhunan.",
+        "Nadadagdagan ang imprastruktura dahil sa panlabas na tulong."
+      ],
+      "answer": "Nalilimitahan ang pagpapasiya dahil sa hindi patas na kondisyon."
+    },
+    {
+      "q": "Nagtayo ng planta ang isang multinational corporation. Nadagdagan ang trabaho ngunit may reklamo sa mababang pasahod at polusyon. Aling pagsusuri ang pinakatumpak?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Suriin ang pagdami ng produkto at paglaki ng bilang ng mamimili.",
+        "Suriin ang bilis ng produksiyon at halaga ng mga kagamitan.",
+        "Suriin ang pakinabang sa trabaho at epekto sa tao at kalikasan.",
+        "Suriin ang laki ng puhunan at tagal ng pagtakbo ng planta."
+      ],
+      "answer": "Suriin ang pakinabang sa trabaho at epekto sa tao at kalikasan."
+    },
+    {
+      "q": "Malaking bahagi ng badyet ang nakalaan sa pagbabayad ng utang kaya nabawasan ang pondo sa mga paaralan. Aling ugnayan ang malinaw sa sitwasyon?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Ang bayarin sa utang ay maaaring magbawas sa pondo ng serbisyo.",
+        "Ang bayarin sa utang ay maaaring magpataas sa kita ng paaralan.",
+        "Ang bayarin sa utang ay maaaring magpalawak sa lokal na industriya.",
+        "Ang bayarin sa utang ay maaaring magdagdag sa dayuhang pamumuhunan."
+      ],
+      "answer": "Ang bayarin sa utang ay maaaring magbawas sa pondo ng serbisyo."
+    },
+    {
+      "q": "Dalawang alok na pautang ang pinagpipilian ng pamahalaan. Pareho ang halaga ngunit magkaiba ang kondisyon. Ano ang pinakamainam na batayan?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Dami ng proyektong ipinakita at paraan ng pagpapakilala nito.",
+        "Laki ng kumpanyang kasangkot at lokasyon ng tanggapan nito.",
+        "Tagal ng ugnayan sa nagpautang at dami ng mga transaksiyon.",
+        "Kakayahang magbayad at pagiging patas ng mga kondisyon."
+      ],
+      "answer": "Kakayahang magbayad at pagiging patas ng mga kondisyon."
+    },
+    {
+      "q": "Lumipat ang isang kumpanya ng ilang operasyon nito sa Pilipinas at kumuha ng mga lokal na manggagawa. Aling konsepto ang direktang inilalarawan?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Pagpasok sa debt cycle dahil sa paulit-ulit na paghiram.",
+        "Pagsasagawa ng offshoring dahil sa paglipat ng operasyon.",
+        "Pagpapataw ng kolonyalismo dahil sa tuwirang pamamahala.",
+        "Pagpapalawak ng foreign debt dahil sa pautang sa bansa."
+      ],
+      "answer": "Pagsasagawa ng offshoring dahil sa paglipat ng operasyon."
+    }
+  ]
+},
+  "d2": {
+  "title": "Kawalan ng Pundasyong Industriyal at Pag-asa sa BPO at OFW",
+  "subtitle": "Industriya, serbisyo at hanapbuhay",
+  "video": "https://youtu.be/HO1r39x6puU",
+  "practice": [
+    {
+      "q": "Mga pangunahing kakayahan at pasilidad na kailangan ng bansa upang makagawa at makapagproseso ng mga produkto.",
+      "answer": "PUNDASYONG INDUSTRIYAL",
+      "kind": "PAGKILALA",
+      "options": [
+        "PUNDASYONG INDUSTRIYAL",
+        "INDUSTRIYALISASYON",
+        "IMPORT",
+        "OFW"
+      ]
+    },
+    {
+      "q": "Proseso ng pagpapaunlad at pagpapalawak ng mga industriya gamit ang teknolohiya at makinarya.",
+      "answer": "INDUSTRIYALISASYON",
+      "kind": "PAGKILALA",
+      "options": [
+        "INDUSTRIYALISASYON",
+        "FREE TRADE",
+        "EXPORT",
+        "REMITTANCE"
+      ]
+    },
+    {
+      "q": "Malayang kalakalan na may pinababang hadlang sa pagpapalitan ng mga produkto.",
+      "answer": "FREE TRADE",
+      "kind": "PAGKILALA",
+      "options": [
+        "FREE TRADE",
+        "IMPORT",
+        "BPO",
+        "IMPRASTRAKTURA"
+      ]
+    },
+    {
+      "q": "Pag-aangkat ng mga produkto mula sa ibang bansa.",
+      "answer": "IMPORT",
+      "kind": "PAGKILALA",
+      "options": [
+        "IMPORT",
+        "EXPORT",
+        "OFW",
+        "BURUKRASYA"
+      ]
+    },
+    {
+      "q": "Pagluluwas ng mga produkto patungo sa ibang bansa.",
+      "answer": "EXPORT",
+      "kind": "PAGKILALA",
+      "options": [
+        "EXPORT",
+        "BPO",
+        "REMITTANCE",
+        "PUNDASYONG INDUSTRIYAL"
+      ]
+    },
+    {
+      "q": "Pagpapagawa ng ilang proseso ng negosyo sa panlabas na tagapagbigay ng serbisyo.",
+      "answer": "BPO",
+      "kind": "PAGKILALA",
+      "options": [
+        "BPO",
+        "OFW",
+        "IMPRASTRAKTURA",
+        "INDUSTRIYALISASYON"
+      ]
+    },
+    {
+      "q": "Pilipinong nagtatrabaho sa ibang bansa.",
+      "answer": "OFW",
+      "kind": "PAGKILALA",
+      "options": [
+        "OFW",
+        "REMITTANCE",
+        "BURUKRASYA",
+        "FREE TRADE"
+      ]
+    },
+    {
+      "q": "Perang ipinadadala ng manggagawa mula sa ibang bansa sa kaniyang pamilya.",
+      "answer": "REMITTANCE",
+      "kind": "PAGKILALA",
+      "options": [
+        "REMITTANCE",
+        "IMPRASTRAKTURA",
+        "PUNDASYONG INDUSTRIYAL",
+        "IMPORT"
+      ]
+    },
+    {
+      "q": "Mga pangunahing pasilidad tulad ng kalsada, daungan at suplay ng kuryente na sumusuporta sa produksiyon.",
+      "answer": "IMPRASTRAKTURA",
+      "kind": "PAGKILALA",
+      "options": [
+        "IMPRASTRAKTURA",
+        "BURUKRASYA",
+        "INDUSTRIYALISASYON",
+        "EXPORT"
+      ]
+    },
+    {
+      "q": "Sistema ng mga tanggapan, tuntunin at proseso sa pamahalaan na maaaring maging hadlang sa negosyo kapag labis at mabagal ang mga proseso nito.",
+      "answer": "BURUKRASYA",
+      "kind": "PAGKILALA",
+      "options": [
+        "BURUKRASYA",
+        "PUNDASYONG INDUSTRIYAL",
+        "FREE TRADE",
+        "BPO"
+      ]
+    },
+    {
+      "q": "Alin ang kumpletong halimbawa ng mahahalagang bahagi ng pundasyong industriyal?",
+      "answer": "Puhunan, makinarya, kasanayan ng manggagawa at imprastraktura",
+      "options": [
+        "Puhunan, makinarya, kasanayan ng manggagawa at imprastraktura",
+        "Likas na yaman lamang nang walang pasilidad o manggagawa",
+        "Mga patalastas, kasiyahan at patimpalak lamang",
+        "Pag-aangkat lamang ng tapos nang produkto"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Paano nakaimpluwensiya ang ilang patakarang kolonyal sa pag-unlad ng sariling industriya ng Pilipinas?",
+      "answer": "Naging nakatuon sa hilaw na produktong iniluluwas at pag-aangkat ng yaring produkto",
+      "options": [
+        "Naging nakatuon sa hilaw na produktong iniluluwas at pag-aangkat ng yaring produkto",
+        "Lubos na inalis ang pangangailangan sa dayuhang pamilihan",
+        "Nakapagtayo agad ng pantay-pantay na industriya sa lahat ng pulo",
+        "Nawala ang pag-aangkat at pagluluwas ng produkto"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Ano ang pangunahing layunin ng industriyalisasyon sa pagproseso ng niyog tungo sa virgin coconut oil?",
+      "answer": "Dagdagan ang halaga ng hilaw na materyales at lumikha ng hanapbuhay",
+      "options": [
+        "Dagdagan ang halaga ng hilaw na materyales at lumikha ng hanapbuhay",
+        "Iwasan ang paggamit ng anumang makinarya",
+        "Magbenta lamang ng hilaw na niyog nang walang pagproseso",
+        "Pigilan ang paglikha ng anumang produktong yari"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Bakit mahalaga ang maaasahang kuryente, daungan at kalsada sa isang pagawaan?",
+      "answer": "Pinapadali ng mga ito ang tuloy-tuloy na produksiyon at paghahatid ng kalakal",
+      "options": [
+        "Pinapadali ng mga ito ang tuloy-tuloy na produksiyon at paghahatid ng kalakal",
+        "Pinapalitan ng mga ito ang pangangailangan sa mga manggagawa",
+        "Inaalis ng mga ito ang lahat ng gastusin sa paggawa",
+        "Hindi na kailangan ng mga ito ang anumang pagpapanatili"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Anong halimbawa ang nagpapakita ng burukrasyang naging hadlang sa industriya?",
+      "answer": "Paulit-ulit at mabagal na permit na walang malinaw na proseso",
+      "options": [
+        "Paulit-ulit at mabagal na permit na walang malinaw na proseso",
+        "Malinaw at mabilis na paglilingkod sa mga aplikante",
+        "Pare-parehong tuntuning sinusunod ng lahat ng negosyo",
+        "Tapat na pangangasiwa sa pagpasok ng mga produkto"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Aling paglalarawan ang tamang pagkakaiba ng outsourcing at offshoring?",
+      "answer": "Outsourcing ay pagpapagawa sa ibang kompanya; offshoring ay paglipat ng operasyon sa ibang bansa",
+      "options": [
+        "Outsourcing ay pagpapagawa sa ibang kompanya; offshoring ay paglipat ng operasyon sa ibang bansa",
+        "Outsourcing ay pag-aangkat; offshoring ay pag-iimpok sa bangko",
+        "Outsourcing ay utang panlabas; offshoring ay pagkonsumo",
+        "Outsourcing ay pagluluwas; offshoring ay pagbabayad ng buwis"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "May empleyado sa Pilipinas na nagbibigay ng customer support sa dayuhang kliyente. Saang sektor pangunahing kabilang ang trabaho niya?",
+      "answer": "Sektor ng serbisyo sa pamamagitan ng BPO",
+      "options": [
+        "Sektor ng serbisyo sa pamamagitan ng BPO",
+        "Sektor ng pagmimina at pagkuha ng mineral",
+        "Sektor ng pangingisda at paghahayupan",
+        "Sektor ng pagtatanim lamang ng palay"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Ano ang isang posibleng hamon sa pamilya ng isang OFW ayon sa aralin?",
+      "answer": "Pagkawalay sa pamilya dahil sa pagtatrabaho sa ibang bansa",
+      "options": [
+        "Pagkawalay sa pamilya dahil sa pagtatrabaho sa ibang bansa",
+        "Awtomatikong pagkawala ng lahat ng kinikita",
+        "Kawalan ng anumang pagkakaugnay sa remittance",
+        "Pagbabawal sa anumang pagsasanay ng manggagawa"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Paano nakatutulong ang remittance sa sambahayan ng isang OFW?",
+      "answer": "Naiilalaan sa pagkain, edukasyon, kalusugan at iba pang pangangailangan",
+      "options": [
+        "Naiilalaan sa pagkain, edukasyon, kalusugan at iba pang pangangailangan",
+        "Napapalitan nito ang lahat ng pasilidad sa bansa",
+        "Awtomatikong nawawala ang lahat ng pagtaas ng presyo",
+        "Natutukoy nito ang karapatan ng pamilya sa pagboto"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Ano ang pinakamainam na direksiyon ng pag-unlad para sa Pilipinas?",
+      "answer": "Palakasin ang lokal na industriya kasabay ng pakinabang sa BPO at OFW",
+      "options": [
+        "Palakasin ang lokal na industriya kasabay ng pakinabang sa BPO at OFW",
+        "Umasa lamang sa remittance sa halip na gumawa ng sariling produkto",
+        "Itigil ang pagsasanay sa teknolohiya at makinarya",
+        "Iwasan ang paglikha ng disenteng trabaho sa sariling bansa"
+      ],
+      "kind": "PAGSUSURI"
+    }
+  ],
+  "final": [
+    {
+      "q": "Sagana sa niyog ang isang bayan ngunit karamihan sa ani nito ay iniluluwas nang hilaw. Aling hakbang ang higit na makapagpapalakas ng lokal na industriya?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Magtatag ng pasilidad sa pagproseso ng niyog.",
+        "Pagbutihin ang pag-iimbak ng bagong aning niyog.",
+        "Palawakin ang pamilihan ng mga produktong agrikultural.",
+        "Mamuhunan sa pagpaparami ng mga taniman."
+      ],
+      "answer": "Magtatag ng pasilidad sa pagproseso ng niyog."
+    },
+    {
+      "q": "May sapat na puhunan ang isang kooperatiba, ngunit nahihirapan itong patakbuhin ang planta dahil sa brownout at pagkaantala ng mga suplay. Alin ang dapat nitong bigyang-priyoridad?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Pagpapalawak ng pamilihan ng mga produkto.",
+        "Pagdaragdag ng makinarya at mga kagamitan.",
+        "Pagpapahusay ng suplay ng kuryente at transportasyon.",
+        "Pagpapalawak ng pagsasanay ng mga manggagawa."
+      ],
+      "answer": "Pagpapahusay ng suplay ng kuryente at transportasyon."
+    },
+    {
+      "q": "Kumuha ang isang dayuhang kompanya ng BPO sa Pilipinas na nagbigay ng hanapbuhay sa mga lokal na aplikante. Anong ambag sa ekonomiya ang tuwirang ipinakikita?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Pagpapalawak ng pamilihan ng mga lokal na produkto.",
+        "Paglikha ng trabaho sa sektor ng serbisyo.",
+        "Pagpapaunlad ng teknolohiya sa mga lokal na industriya.",
+        "Pagpapataas ng kakayahan ng mga lokal na negosyo."
+      ],
+      "answer": "Paglikha ng trabaho sa sektor ng serbisyo."
+    },
+    {
+      "q": "Ginagamit ng isang pamilya ang remittance ng kanilang kamag-anak na OFW para sa pagkain, edukasyon at kalusugan. Aling epekto ang pinakatwirang ipinakikita?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Pagtaas ng demand para sa mga lokal na produkto.",
+        "Paglago ng kita ng mga lokal na negosyo.",
+        "Pagdami ng oportunidad sa sektor ng serbisyo.",
+        "Pagtaas ng kakayahan ng pamilya na matugunan ang pangangailangan."
+      ],
+      "answer": "Pagtaas ng kakayahan ng pamilya na matugunan ang pangangailangan."
+    },
+    {
+      "q": "Malaki ang kita ng Pilipinas mula sa BPO at remittance ng mga OFW, ngunit limitado ang mga trabahong industriyal. Aling hakbang ang higit na makatutugon sa hamong ito?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Palawakin ang pagsasanay para sa mga trabahong BPO.",
+        "Paunlarin ang lokal na industriya kasabay ng sektor ng serbisyo.",
+        "Suportahan ang mga OFW sa paghahanap ng mas magandang trabaho.",
+        "Palawakin ang pamilihan ng mga produktong agrikultural."
+      ],
+      "answer": "Paunlarin ang lokal na industriya kasabay ng sektor ng serbisyo."
+    }
+  ]
+},
+  "d3": {
+  "title": "Agwat ng Mayaman at Mahirap at mga Hamon sa Agrikultura at Food Security",
+  "subtitle": "Kita, agrikultura at seguridad sa pagkain",
+  "video": "https://youtu.be/OEONH2LNRpY",
+  "practice": [
+    {
+      "q": "Hindi pantay na pamamahagi ng kita sa mga mamamayan.",
+      "answer": "INCOME INEQUALITY",
+      "kind": "PAGKILALA",
+      "options": [
+        "INCOME INEQUALITY",
+        "KAHIRAPAN",
+        "AGRIKULTURA",
+        "AVAILABILITY"
+      ]
+    },
+    {
+      "q": "Kalagayang hindi kayang matugunan ang mga pangunahing pangangailangan.",
+      "answer": "KAHIRAPAN",
+      "kind": "PAGKILALA",
+      "options": [
+        "KAHIRAPAN",
+        "GINI INDEX",
+        "CLIMATE CHANGE",
+        "ACCESS"
+      ]
+    },
+    {
+      "q": "Panukat ng antas ng hindi pagkakapantay-pantay ng pamamahagi ng kita.",
+      "answer": "GINI INDEX",
+      "kind": "PAGKILALA",
+      "options": [
+        "GINI INDEX",
+        "AGRIKULTURA",
+        "FOOD SECURITY",
+        "UTILIZATION"
+      ]
+    },
+    {
+      "q": "Sektor na lumilikha ng pagkain at hilaw na materyales sa pamamagitan ng pagsasaka, paghahayupan at iba pang kaugnay na gawain.",
+      "answer": "AGRIKULTURA",
+      "kind": "PAGKILALA",
+      "options": [
+        "AGRIKULTURA",
+        "CLIMATE CHANGE",
+        "AVAILABILITY",
+        "STABILITY"
+      ]
+    },
+    {
+      "q": "Pangmatagalang pagbabago ng klima na maaaring makaapekto sa dami at kalidad ng ani.",
+      "answer": "CLIMATE CHANGE",
+      "kind": "PAGKILALA",
+      "options": [
+        "CLIMATE CHANGE",
+        "FOOD SECURITY",
+        "ACCESS",
+        "INCOME INEQUALITY"
+      ]
+    },
+    {
+      "q": "Kalagayang may sapat, ligtas at masustansiyang pagkain na kayang makuha ng mga mamamayan sa lahat ng panahon.",
+      "answer": "FOOD SECURITY",
+      "kind": "PAGKILALA",
+      "options": [
+        "FOOD SECURITY",
+        "AVAILABILITY",
+        "UTILIZATION",
+        "KAHIRAPAN"
+      ]
+    },
+    {
+      "q": "Dimensiyon ng food security na tumutukoy sa pagkakaroon ng sapat na suplay ng pagkain.",
+      "answer": "AVAILABILITY",
+      "kind": "PAGKILALA",
+      "options": [
+        "AVAILABILITY",
+        "ACCESS",
+        "STABILITY",
+        "GINI INDEX"
+      ]
+    },
+    {
+      "q": "Dimensiyon ng food security na tumutukoy sa kakayahang makakuha at makabili ng pagkain.",
+      "answer": "ACCESS",
+      "kind": "PAGKILALA",
+      "options": [
+        "ACCESS",
+        "UTILIZATION",
+        "INCOME INEQUALITY",
+        "AGRIKULTURA"
+      ]
+    },
+    {
+      "q": "Dimensiyon ng food security na tumutukoy sa wastong paggamit ng ligtas at masustansiyang pagkain.",
+      "answer": "UTILIZATION",
+      "kind": "PAGKILALA",
+      "options": [
+        "UTILIZATION",
+        "STABILITY",
+        "KAHIRAPAN",
+        "CLIMATE CHANGE"
+      ]
+    },
+    {
+      "q": "Dimensiyon ng food security na tumutukoy sa tuloy-tuloy na pagkakaroon at akses sa pagkain sa lahat ng panahon.",
+      "answer": "STABILITY",
+      "kind": "PAGKILALA",
+      "options": [
+        "STABILITY",
+        "INCOME INEQUALITY",
+        "GINI INDEX",
+        "FOOD SECURITY"
+      ]
+    },
+    {
+      "q": "Ano ang ipinapahiwatig ng mas mababang Gini Index?",
+      "answer": "Mas pantay ang pamamahagi ng kita sa mga mamamayan",
+      "options": [
+        "Mas pantay ang pamamahagi ng kita sa mga mamamayan",
+        "Mas hindi pantay ang lahat ng pagmamay-ari ng lupain",
+        "Mas mabilis ang pagtaas ng presyo ng lahat ng bilihin",
+        "Mas mataas agad ang bilang ng mga inaangkat na produkto"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Ayon sa lesson script, ano ang Gini Index ng Pilipinas para sa 2023?",
+      "answer": "39.3",
+      "options": [
+        "39.3",
+        "15.5",
+        "80.0",
+        "100.0"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Aling 2023 datos ang tumutukoy sa antas ng kahirapan sa Pilipinas sa aralin?",
+      "answer": "15.5%",
+      "options": [
+        "15.5%",
+        "39.3%",
+        "100%",
+        "0%"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Maaaring bumaba ang kahirapan ngunit malaki pa rin ang agwat sa mayaman at mahirap. Bakit?",
+      "answer": "Magkaiba ang pagsukat ng kahirapan at hindi pantay na pamamahagi ng kita",
+      "options": [
+        "Magkaiba ang pagsukat ng kahirapan at hindi pantay na pamamahagi ng kita",
+        "Pareho lamang ang kahulugan ng lahat ng panukat ng ekonomiya",
+        "Walang kaugnayan sa kabuhayan ang pamamahagi ng kita",
+        "Ang pagdami ng produkto ay nagtatakda ng pantay na kita ng lahat"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Alin ang maaaring dahilan ng hindi pantay na oportunidad sa pagkita?",
+      "answer": "Hindi pantay na akses sa edukasyon, pagsasanay at puhunan",
+      "options": [
+        "Hindi pantay na akses sa edukasyon, pagsasanay at puhunan",
+        "Pare-parehong akses sa mga mapagkukunan at serbisyo",
+        "Pantay na oportunidad sa lahat ng trabaho at negosyo",
+        "Patas na pagtrato sa lahat ng naghahanapbuhay"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Aling sitwasyon ang nagpapakita ng problemang may kaugnayan sa post-harvest facilities?",
+      "answer": "Nasira ang palay dahil walang maayos na patuyuan at imbakan",
+      "options": [
+        "Nasira ang palay dahil walang maayos na patuyuan at imbakan",
+        "Kulang ang tubig sa palayan dahil walang irigasyon",
+        "Nahirapan ang magsasaka sa pagpili ng binhi bago magtanim",
+        "Bumaba ang ani dahil sa matinding tagtuyot"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Ano ang maaaring maging epekto ng matinding pagbaha o tagtuyot sa agrikultura?",
+      "answer": "Pagbaba ng ani at posibleng pagliit ng suplay ng pagkain",
+      "options": [
+        "Pagbaba ng ani at posibleng pagliit ng suplay ng pagkain",
+        "Awtomatikong pagtaas ng ani sa lahat ng pananim",
+        "Paglaho ng pangangailangan sa imbakan at irigasyon",
+        "Pagiging pantay ng kita ng lahat ng pamilya"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Sapat ang pagkain ngayon, ngunit madalas napuputol ang suplay sa panahon ng kalamidad. Anong dimensiyon ang kailangang patatagin?",
+      "answer": "STABILITY",
+      "options": [
+        "STABILITY",
+        "UTILIZATION",
+        "ACCESS",
+        "GINI INDEX"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "May masustansiyang pagkain ngunit hindi ito maayos na naihahanda at nagagamit para sa kalusugan. Anong dimensiyon ang kaugnay nito?",
+      "answer": "UTILIZATION",
+      "options": [
+        "UTILIZATION",
+        "AVAILABILITY",
+        "STABILITY",
+        "INCOME INEQUALITY"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Paano magkaugnay ang income inequality at food security?",
+      "answer": "Maaaring hindi makabili ng sapat na pagkain ang pamilyang mababa ang kita kahit may suplay",
+      "options": [
+        "Maaaring hindi makabili ng sapat na pagkain ang pamilyang mababa ang kita kahit may suplay",
+        "Awtomatikong sapat ang nutrisyon kapag maraming produktong ipinagbibili",
+        "Walang kaugnayan ang kita sa kakayahang makakuha ng pagkain",
+        "Ang mataas na ani ay nangangahulugang pantay na ang kita ng lahat"
+      ],
+      "kind": "PAGSUSURI"
+    }
+  ],
+  "final": [
+    {
+      "q": "Tumaas ang kabuuang kita ng isang bayan, ngunit mas malaking bahagi ng nadagdag na kita ang napunta sa iilang pamilya. Aling datos ang higit na makatutulong upang masuri ang agwat ng mayaman at mahirap?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Kabuuang halaga ng mga produktong nalikha.",
+        "Bilang ng mga mamamayang may hanapbuhay.",
+        "Pamamahagi ng kita sa iba't ibang pangkat ng mamamayan.",
+        "Pagbabago ng presyo ng mga pangunahing bilihin."
+      ],
+      "answer": "Pamamahagi ng kita sa iba't ibang pangkat ng mamamayan."
+    },
+    {
+      "q": "Sapat ang bigas sa pamilihan, ngunit kulang ang kita ng ilang pamilya upang makabili nito. Aling dimensiyon ng food security ang pangunahing hamon?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "ACCESS — Kakayahang makakuha at makabili ng pagkain.",
+        "AVAILABILITY — Pagkakaroon ng sapat na suplay ng pagkain.",
+        "UTILIZATION — Wastong paggamit ng masustansiyang pagkain.",
+        "STABILITY — Tuloy-tuloy na pagkakaroon at akses sa pagkain."
+      ],
+      "answer": "ACCESS — Kakayahang makakuha at makabili ng pagkain."
+    },
+    {
+      "q": "Sapat ang ani ng palay sa isang pamayanan, ngunit malaking bahagi nito ang nasisira bago maibenta. Aling hakbang ang dapat bigyang-priyoridad?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Pagpapahusay ng irigasyon at suplay ng tubig.",
+        "Pagpapatayo ng pasilidad sa pagpapatuyo at imbakan.",
+        "Pagbibigay ng puhunan para sa susunod na taniman.",
+        "Pagpapalawak ng pamilihan ng mga produktong agrikultural."
+      ],
+      "answer": "Pagpapatayo ng pasilidad sa pagpapatuyo at imbakan."
+    },
+    {
+      "q": "Maraming magsasaka ang nawalan ng ani dahil sa matinding tagtuyot. Aling epekto ang direktang nakaaapekto sa AVAILABILITY ng pagkain?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Pagtaas ng presyo ng pagkain sa pamilihan.",
+        "Pagbaba ng kita ng mga lokal na magsasaka.",
+        "Pagliit ng kakayahan ng pamilya na makabili.",
+        "Pagbawas ng suplay ng mga produktong agrikultural."
+      ],
+      "answer": "Pagbawas ng suplay ng mga produktong agrikultural."
+    },
+    {
+      "q": "Nahaharap ang maliliit na magsasaka sa kakulangan ng puhunan, imbakan at mapagbebentahan ng ani. Aling programa ang higit na makatutugon sa kanilang mga suliranin?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Pagpapahusay ng irigasyon, binhi at mga kagamitan.",
+        "Pagpapalawak ng akses sa pautang, imbakan at pamilihan.",
+        "Pagbibigay ng pagsasanay, teknolohiya at serbisyong agrikultural.",
+        "Pagpapaunlad ng transportasyon, kalsada at pangangalakal."
+      ],
+      "answer": "Pagpapalawak ng akses sa pautang, imbakan at pamilihan."
+    }
+  ]
+},
+  "d4": {
+  "title": "Mga Hamon sa Pagkakakilanlang Pilipino at Pangangalaga sa Kapakanan ng mga Pangkat-Etniko",
+  "subtitle": "Pamanang kultural, karapatan at pagkakaisa",
+  // DAY 4 VIDEO LINK — paste the YouTube address inside the quotes
+  "video": "",
+  "practice": [
+    {
+      "q": "Pagkilala at pag-unawa sa sarili bilang bahagi ng sambayanang Pilipino.",
+      "answer": "PAGKAKAKILANLANG PILIPINO",
+      "kind": "PAGKILALA",
+      "options": [
+        "PAGKAKAKILANLANG PILIPINO",
+        "PANGKAT-ETNIKO",
+        "GLOBALISASYON",
+        "ANCESTRAL DOMAIN"
+      ]
+    },
+    {
+      "q": "Pangkat ng mga taong may magkakaugnay na kasaysayan, wika, tradisyon o pamanang kultural.",
+      "answer": "PANGKAT-ETNIKO",
+      "kind": "PAGKILALA",
+      "options": [
+        "PANGKAT-ETNIKO",
+        "PAMANANG KULTURAL",
+        "INDIGENOUS PEOPLES (IPs)",
+        "INDIGENOUS PEOPLES’ RIGHTS ACT (IPRA O RA 8371)"
+      ]
+    },
+    {
+      "q": "Mga kaugalian, kaalaman, sining at tradisyong ipinapasa sa mga susunod na henerasyon.",
+      "answer": "PAMANANG KULTURAL",
+      "kind": "PAGKILALA",
+      "options": [
+        "PAMANANG KULTURAL",
+        "GLOBALISASYON",
+        "FILIPINO",
+        "DISKRIMINASYON"
+      ]
+    },
+    {
+      "q": "Paglawak ng ugnayan ng mga bansa sa ekonomiya, komunikasyon at kultura.",
+      "answer": "GLOBALISASYON",
+      "kind": "PAGKILALA",
+      "options": [
+        "GLOBALISASYON",
+        "INDIGENOUS PEOPLES (IPs)",
+        "ANCESTRAL DOMAIN",
+        "NATIONAL COMMISSION ON INDIGENOUS PEOPLES (NCIP)"
+      ]
+    },
+    {
+      "q": "Mga katutubong mamamayang may natatanging pagkakakilanlan, kultura at ugnayan sa lupaing ninuno.",
+      "answer": "INDIGENOUS PEOPLES (IPs)",
+      "kind": "PAGKILALA",
+      "options": [
+        "INDIGENOUS PEOPLES (IPs)",
+        "FILIPINO",
+        "INDIGENOUS PEOPLES’ RIGHTS ACT (IPRA O RA 8371)",
+        "PAGKAKAKILANLANG PILIPINO"
+      ]
+    },
+    {
+      "q": "Pambansang wika ng Pilipinas ayon sa 1987 Saligang Batas.",
+      "answer": "FILIPINO",
+      "kind": "PAGKILALA",
+      "options": [
+        "FILIPINO",
+        "ANCESTRAL DOMAIN",
+        "DISKRIMINASYON",
+        "PANGKAT-ETNIKO"
+      ]
+    },
+    {
+      "q": "Teritoryong kinikilala bilang lupaing ninuno ng mga katutubong mamamayan.",
+      "answer": "ANCESTRAL DOMAIN",
+      "kind": "PAGKILALA",
+      "options": [
+        "ANCESTRAL DOMAIN",
+        "INDIGENOUS PEOPLES’ RIGHTS ACT (IPRA O RA 8371)",
+        "NATIONAL COMMISSION ON INDIGENOUS PEOPLES (NCIP)",
+        "PAMANANG KULTURAL"
+      ]
+    },
+    {
+      "q": "Batas na kumikilala sa mga karapatan ng katutubong mamamayan sa Pilipinas.",
+      "answer": "INDIGENOUS PEOPLES’ RIGHTS ACT (IPRA O RA 8371)",
+      "kind": "PAGKILALA",
+      "options": [
+        "INDIGENOUS PEOPLES’ RIGHTS ACT (IPRA O RA 8371)",
+        "DISKRIMINASYON",
+        "PAGKAKAKILANLANG PILIPINO",
+        "GLOBALISASYON"
+      ]
+    },
+    {
+      "q": "Hindi makatarungang pagtrato batay sa kultura, wika o pagkakakilanlan ng tao o pangkat.",
+      "answer": "DISKRIMINASYON",
+      "kind": "PAGKILALA",
+      "options": [
+        "DISKRIMINASYON",
+        "NATIONAL COMMISSION ON INDIGENOUS PEOPLES (NCIP)",
+        "PANGKAT-ETNIKO",
+        "INDIGENOUS PEOPLES (IPs)"
+      ]
+    },
+    {
+      "q": "Ahensiya ng pamahalaang nagtataguyod ng mga karapatan ng katutubong mamamayan.",
+      "answer": "NATIONAL COMMISSION ON INDIGENOUS PEOPLES (NCIP)",
+      "kind": "PAGKILALA",
+      "options": [
+        "NATIONAL COMMISSION ON INDIGENOUS PEOPLES (NCIP)",
+        "PAGKAKAKILANLANG PILIPINO",
+        "PAMANANG KULTURAL",
+        "FILIPINO"
+      ]
+    },
+    {
+      "q": "Ano ang makatarungang paraan ng pagpapatibay ng pagkakakilanlang Pilipino sa paaralan?",
+      "answer": "Kilalanin ang iba’t ibang wika at kultura bilang bahagi ng iisang bansa",
+      "options": [
+        "Kilalanin ang iba’t ibang wika at kultura bilang bahagi ng iisang bansa",
+        "Iwasan ang lahat ng wikang hindi ginagamit ng nakararami",
+        "Piliin lamang ang tradisyong pamilyar sa isang pangkat",
+        "Ipagpalagay na hindi bahagi ng bansa ang ibang pangkat-etniko"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Bakit mahalagang pangalagaan ang pamanang kultural?",
+      "answer": "Nagpapatuloy ito ng mga kaugalian, kaalaman at tradisyon sa susunod na henerasyon",
+      "options": [
+        "Nagpapatuloy ito ng mga kaugalian, kaalaman at tradisyon sa susunod na henerasyon",
+        "Inaalis nito ang karapatan ng ibang pangkat na magkaroon ng kultura",
+        "Pinipigilan nito ang anumang pag-aaral ng kasaysayan",
+        "Tinutukoy nito kung sino lamang ang maaaring maging Pilipino"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Alin ang angkop na pagtugon sa globalisasyon ayon sa aralin?",
+      "answer": "Matuto sa ibang kultura habang pinangangalagaan ang sariling wika at tradisyon",
+      "options": [
+        "Matuto sa ibang kultura habang pinangangalagaan ang sariling wika at tradisyon",
+        "Iwan ang sariling wika upang matanggap ang lahat ng impluwensiya",
+        "Ipagbawal ang anumang pakikipag-ugnayan sa ibang bansa",
+        "Ituring na mas mahalaga lagi ang banyagang kultura"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "May kaklaseng hindi gaanong mahusay sa Ingles ngunit mahusay sa sariling wikang rehiyonal. Ano ang angkop na pagtrato?",
+      "answer": "Igalang ang kaniyang wika at huwag gawing batayan ng halaga ng tao ang husay sa Ingles",
+      "options": [
+        "Igalang ang kaniyang wika at huwag gawing batayan ng halaga ng tao ang husay sa Ingles",
+        "Iwasan siyang isama sa mga gawain sa klase",
+        "Ipagpalagay na wala siyang maibabahaging ideya",
+        "Bawasan ang kaniyang pagkakataong makilahok"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Bakit mahalaga sa ilang katutubong pamayanan ang lupaing ninuno?",
+      "answer": "Kaugnay ito ng kanilang kasaysayan, kabuhayan at kultura",
+      "options": [
+        "Kaugnay ito ng kanilang kasaysayan, kabuhayan at kultura",
+        "Pangalan lamang ito ng karaniwang lupang maaaring ipamigay",
+        "Wala itong kaugnayan sa tradisyon o pagkakakilanlan",
+        "Para lamang ito sa pagtatayo ng mga malalaking pabrika"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Aling hakbang ang makatutugon sa limitadong akses ng katutubong kabataan sa edukasyon?",
+      "answer": "Maglaan ng angkop at tuloy-tuloy na serbisyong pang-edukasyon na maaabot nila",
+      "options": [
+        "Maglaan ng angkop at tuloy-tuloy na serbisyong pang-edukasyon na maaabot nila",
+        "Ipagpalagay na hindi sila nangangailangan ng pormal na edukasyon",
+        "Iisang pamamaraan lamang ang ipagamit sa lahat kahit hindi angkop",
+        "Itigil ang konsultasyon tungkol sa pangangailangan ng pamayanan"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Alin ang karapatang kabilang sa IPRA ayon sa lesson script?",
+      "answer": "Karapatan sa lupaing ninuno at integridad ng kultura",
+      "options": [
+        "Karapatan sa lupaing ninuno at integridad ng kultura",
+        "Awtomatikong pag-alis ng lahat ng lokal na pamahalaan",
+        "Eksklusibong karapatang magtakda ng batas para sa lahat ng bansa",
+        "Pagbabawal sa paggamit ng lahat ng katutubong wika"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Ano ang mahalagang diwa ng Free, Prior and Informed Consent (FPIC)?",
+      "answer": "Malaya at may sapat na kaalamang pagpapasiya ng pamayanan bago ang gawaing saklaw ng batas",
+      "options": [
+        "Malaya at may sapat na kaalamang pagpapasiya ng pamayanan bago ang gawaing saklaw ng batas",
+        "Pagbibigay lamang ng paunawa matapos simulan ang proyekto",
+        "Pagpapasiya ng dayuhang kompanya nang walang konsultasyon",
+        "Pagpayag ng kahit sinong indibidwal sa ngalan ng buong komunidad"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Paano dapat kumilos ang klase bago magtanghal ng tradisyong katutubo na nakita online?",
+      "answer": "Makipag-ugnayan sa pamayanan at igalang ang kanilang pahintulot at pagpapasiya",
+      "options": [
+        "Makipag-ugnayan sa pamayanan at igalang ang kanilang pahintulot at pagpapasiya",
+        "Gayahin agad ang tradisyon kahit hindi nauunawaan ang kahulugan",
+        "Sabihing walang may karapatan sa sariling pamanang kultura",
+        "Iwasan ang anumang pagtanong sa mga kasapi ng pamayanan"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Ano ang magagawa ng kabataan upang makatulong sa pagkabansa sa gitna ng pagkakaiba-iba?",
+      "answer": "Makinig sa iba’t ibang pangkat at tumutol sa diskriminasyon",
+      "options": [
+        "Makinig sa iba’t ibang pangkat at tumutol sa diskriminasyon",
+        "Limitahan ang pakikilahok ng mga may ibang wika",
+        "Ituring na hindi mahalaga ang karapatan ng katutubo",
+        "Gawing batayan ng paggalang ang yaman at kasikatan"
+      ],
+      "kind": "PAGSUSURI"
+    }
+  ],
+  "final": [
+    {
+      "q": "Magkakaiba ang wika at tradisyon ng mga mag-aaral sa isang paaralan, ngunit lahat ay Pilipino.  Aling hakbang ang higit na nagpapatatag sa pagkakakilanlang Pilipino?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Magtuon sa mga tradisyong pamilyar sa karamihan.",
+        "Maglaan ng magkakahiwalay na gawain sa bawat pangkat.",
+        "Gumamit ng iisang wika sa lahat ng pagtatanghal.",
+        "Kilalanin ang iba’t ibang kultura sa iisang pagkabansa."
+      ],
+      "answer": "Kilalanin ang iba’t ibang kultura sa iisang pagkabansa."
+    },
+    {
+      "q": "May panukalang proyekto sa lupaing ninuno ng isang katutubong pamayanan.  Aling hakbang ang dapat unahin upang mapangalagaan ang karapatan nito?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Suriin ang trabaho at kita na malilikha ng proyekto.",
+        "Sundin ang angkop na proseso ng konsultasyon at FPIC.",
+        "Alamin ang gastusin at mga kagamitang kakailanganin.",
+        "Ihambing ang mapagkukunan ng pondong gagamitin."
+      ],
+      "answer": "Sundin ang angkop na proseso ng konsultasyon at FPIC."
+    },
+    {
+      "q": "Mahilig ang mga kabataan sa banyagang musika ngunit unti-unting hindi na nila ginagamit ang sariling wika. Aling tugon ang higit na nagpapahalaga sa pagkakakilanlan?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Gamitin at paunlarin ang sariling wika habang natututo sa iba.",
+        "Palawakin ang pagtangkilik sa musikang mula sa ibang bansa.",
+        "Gumamit ng wikang banyaga sa lahat ng pagtatanghal.",
+        "Ituon ang mga gawain sa mga tradisyong popular sa internet."
+      ],
+      "answer": "Gamitin at paunlarin ang sariling wika habang natututo sa iba."
+    },
+    {
+      "q": "Nahihirapang makapag-aral ang mga batang katutubo dahil malayo ang kanilang pamayanan sa paaralan. Aling hakbang ang direktang makatutugon sa hadlang?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Magbigay ng karagdagang aklat tungkol sa lokal na kultura.",
+        "Maglunsad ng paligsahan para sa mga batang katutubo.",
+        "Maglaan ng angkop na paraan upang maabot ang edukasyon.",
+        "Magdaos ng programang nagpapakilala sa pamayanan."
+      ],
+      "answer": "Maglaan ng angkop na paraan upang maabot ang edukasyon."
+    },
+    {
+      "q": "Nais ng klase na magtanghal ng isang tradisyong katutubo na nakita nila sa internet. Aling hakbang ang higit na nagpapakita ng paggalang sa integridad ng kultura?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Suriin kung angkop ang mga kasuotan sa pagtatanghal.",
+        "Makipag-ugnayan sa pamayanan at igalang ang kanilang pahintulot.",
+        "Maghanap ng mga larawang nagpapakita ng tradisyong iyon.",
+        "Ihambing ang iba’t ibang paraan ng pagtatanghal nito."
+      ],
+      "answer": "Makipag-ugnayan sa pamayanan at igalang ang kanilang pahintulot."
+    }
+  ]
+},
+  "d5": {
+  "title": "Mga Hamon sa Gender Equality, Inclusive Education, Paggamit ng ICT at Social Media, at Pagpapaunlad ng Isports",
+  "subtitle": "Pantay na oportunidad sa makabagong lipunan",
+  // DAY 5 VIDEO LINK — paste the YouTube address inside the quotes
+  "video": "",
+  "practice": [
+    {
+      "q": "Pantay na karapatan, responsibilidad at makatarungang oportunidad anuman ang kasarian.",
+      "answer": "GENDER EQUALITY",
+      "kind": "PAGKILALA",
+      "options": [
+        "GENDER EQUALITY",
+        "GENDER STEREOTYPE",
+        "RA 11650",
+        "MISINFORMATION"
+      ]
+    },
+    {
+      "q": "Nakasanayang pag-aakala sa kakayahan o tungkulin ng tao dahil sa kaniyang kasarian.",
+      "answer": "GENDER STEREOTYPE",
+      "kind": "PAGKILALA",
+      "options": [
+        "GENDER STEREOTYPE",
+        "INCLUSIVE EDUCATION",
+        "ICT",
+        "CYBERBULLYING"
+      ]
+    },
+    {
+      "q": "Edukasyong tumitiyak na ang bawat mag-aaral ay tinatanggap, nakikilahok at natututo sa tulong ng angkop na suporta.",
+      "answer": "INCLUSIVE EDUCATION",
+      "kind": "PAGKILALA",
+      "options": [
+        "INCLUSIVE EDUCATION",
+        "RA 11650",
+        "DIGITAL DIVIDE",
+        "CYBERSECURITY"
+      ]
+    },
+    {
+      "q": "Batas na nagtataguyod ng inklusibong edukasyon at serbisyo para sa mga mag-aaral na may kapansanan.",
+      "answer": "RA 11650",
+      "kind": "PAGKILALA",
+      "options": [
+        "RA 11650",
+        "ICT",
+        "MISINFORMATION",
+        "HIDILYN DIAZ"
+      ]
+    },
+    {
+      "q": "Teknolohiyang ginagamit sa pagkuha, pagproseso, pag-iimbak at pagbabahagi ng impormasyon.",
+      "answer": "ICT",
+      "kind": "PAGKILALA",
+      "options": [
+        "ICT",
+        "DIGITAL DIVIDE",
+        "CYBERBULLYING",
+        "GENDER EQUALITY"
+      ]
+    },
+    {
+      "q": "Agwat sa akses at kakayahang gumamit ng teknolohiya.",
+      "answer": "DIGITAL DIVIDE",
+      "kind": "PAGKILALA",
+      "options": [
+        "DIGITAL DIVIDE",
+        "MISINFORMATION",
+        "CYBERSECURITY",
+        "GENDER STEREOTYPE"
+      ]
+    },
+    {
+      "q": "Maling impormasyong naibabahagi sa iba.",
+      "answer": "MISINFORMATION",
+      "kind": "PAGKILALA",
+      "options": [
+        "MISINFORMATION",
+        "CYBERBULLYING",
+        "HIDILYN DIAZ",
+        "INCLUSIVE EDUCATION"
+      ]
+    },
+    {
+      "q": "Pang-aapi o panliligalig gamit ang digital na paraan.",
+      "answer": "CYBERBULLYING",
+      "kind": "PAGKILALA",
+      "options": [
+        "CYBERBULLYING",
+        "CYBERSECURITY",
+        "GENDER EQUALITY",
+        "RA 11650"
+      ]
+    },
+    {
+      "q": "Mga hakbang at sistemang nagpoprotekta sa digital na kagamitan, network at datos.",
+      "answer": "CYBERSECURITY",
+      "kind": "PAGKILALA",
+      "options": [
+        "CYBERSECURITY",
+        "HIDILYN DIAZ",
+        "GENDER STEREOTYPE",
+        "ICT"
+      ]
+    },
+    {
+      "q": "Atletang Pilipinang nakamit ang unang gintong medalya ng Pilipinas sa Olympics.",
+      "answer": "HIDILYN DIAZ",
+      "kind": "PAGKILALA",
+      "options": [
+        "HIDILYN DIAZ",
+        "GENDER EQUALITY",
+        "INCLUSIVE EDUCATION",
+        "DIGITAL DIVIDE"
+      ]
+    },
+    {
+      "q": "Sa pagpili ng pangulo ng klase, anong batayan ang umaayon sa gender equality?",
+      "answer": "Kakayahan at malinaw na pamantayan, anuman ang kasarian",
+      "options": [
+        "Kakayahan at malinaw na pamantayan, anuman ang kasarian",
+        "Pagpili sa iisang kasarian bilang nakagawian",
+        "Pagbubukod batay sa stereotype kahit mahusay ang kandidato",
+        "Pagpapasiya batay lamang sa kasikatan ng kandidato"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Ano ang isang halimbawa ng gender stereotype?",
+      "answer": "Pag-aakalang hindi maaaring mamuno ang isang mag-aaral dahil sa kaniyang kasarian",
+      "options": [
+        "Pag-aakalang hindi maaaring mamuno ang isang mag-aaral dahil sa kaniyang kasarian",
+        "Pagtanggap sa kandidato ayon sa kakayahan",
+        "Pagbibigay ng pantay na pagkakataon sa lahat",
+        "Pagsunod sa malinaw na pamantayan ng pagpili"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Paano maipakikita ang inclusive education sa mag-aaral na gumagamit ng wheelchair?",
+      "answer": "Maglaan ng aksesibleng lugar at alamin ang suportang kailangan niya",
+      "options": [
+        "Maglaan ng aksesibleng lugar at alamin ang suportang kailangan niya",
+        "Ihiwalay siya sa lahat ng gawain kahit may angkop na paraan",
+        "Ipagpalagay na hindi na siya maaaring makilahok",
+        "Iwasang itanong ang kaniyang pangangailangan"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Ano ang pangunahing layunin ng RA 11650 sa aralin?",
+      "answer": "Itaguyod ang inklusibong edukasyon at suporta para sa mag-aaral na may kapansanan",
+      "options": [
+        "Itaguyod ang inklusibong edukasyon at suporta para sa mag-aaral na may kapansanan",
+        "Itakda ang iisang paligsahan para sa lahat ng atleta",
+        "Ipagbawal ang lahat ng makabagong teknolohiya sa paaralan",
+        "Limitahan ang pagpasok ng mga mag-aaral sa paaralan"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Aling pasilidad ang binanggit sa lesson script para sa angkop na suporta sa mga batang may kapansanan?",
+      "answer": "Inclusive Learning Resource Center (ILRC)",
+      "options": [
+        "Inclusive Learning Resource Center (ILRC)",
+        "Sentrong pangkalakalang panlabas",
+        "Tanggapan lamang sa pag-iimbak ng produkto",
+        "Pasilidad para sa pagproseso ng niyog"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Ano ang pinagtutuunan ng Sustainable Development Goal 4 (SDG 4)?",
+      "answer": "Dekalidad at inklusibong edukasyon para sa lahat",
+      "options": [
+        "Dekalidad at inklusibong edukasyon para sa lahat",
+        "Pagpapataas ng presyo ng produktong pang-agrikultura",
+        "Pagbawas ng anumang komunikasyon sa ibang bansa",
+        "Pagtigil sa lahat ng programang pampalakasan"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Ano ang isang halimbawa ng ICT sa pag-aaral?",
+      "answer": "Paggamit ng computer sa pagproseso at pagbabahagi ng impormasyon",
+      "options": [
+        "Paggamit ng computer sa pagproseso at pagbabahagi ng impormasyon",
+        "Paggamit lamang ng papel nang walang teknolohiya",
+        "Pagpili ng atleta para sa paligsahan",
+        "Pagsasanay sa pagtakbo sa court"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Online lamang ang takdang-aralin, ngunit may kaklaseng walang internet. Ano ang praktikal na hakbang?",
+      "answer": "Maglaan ng printed o offline na alternatibo",
+      "options": [
+        "Maglaan ng printed o offline na alternatibo",
+        "Huwag nang payagang makasali ang walang internet",
+        "Taasan ang puntos para sa may mabilis na koneksiyon",
+        "Ipagpalagay na lahat ay may sariling gadget"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Ano ang dapat gawin bago ibahagi ang balitang hindi malinaw ang pinagmulan?",
+      "answer": "Suriin at ihambing sa mga mapagkakatiwalaang sanggunian",
+      "options": [
+        "Suriin at ihambing sa mga mapagkakatiwalaang sanggunian",
+        "Ibahagi agad dahil maraming nag-like",
+        "Maniwala dahil ipinadala ng kakilala",
+        "Gumawa ng bagong pamagat na mas nakakagulat"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Ano ang angkop na unang tugon kung may nakararanas ng cyberbullying?",
+      "answer": "Itala at iulat ang pang-aapi sa mapagkakatiwalaang nakatatanda o naaangkop na channel",
+      "options": [
+        "Itala at iulat ang pang-aapi sa mapagkakatiwalaang nakatatanda o naaangkop na channel",
+        "Gantihan agad ang nang-aapi sa pampublikong post",
+        "Ibahagi pa ang mapanakit na mensahe sa maraming grupo",
+        "Ipagpalagay na hindi na ito mahalaga sa pag-aaral"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Ano ang tinutukoy ng cybercrime?",
+      "answer": "Krimeng gumagamit ng o tumatarget sa teknolohiya",
+      "options": [
+        "Krimeng gumagamit ng o tumatarget sa teknolohiya",
+        "Pagtutulungan ng mga mag-aaral sa pananaliksik",
+        "Ligtas na paggamit ng password at privacy settings",
+        "Pagsusuri ng mapagkakatiwalaang balita"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Alin ang halimbawa ng cybersecurity sa pang-araw-araw na buhay?",
+      "answer": "Pagprotekta ng password at personal na datos",
+      "options": [
+        "Pagprotekta ng password at personal na datos",
+        "Pagbibigay ng password sa sinumang humingi",
+        "Pagbubukas ng kahina-hinalang link nang walang pagsusuri",
+        "Paglalathala ng lahat ng pribadong impormasyon"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Ano ang hamon sa pagpapaunlad ng isports na binanggit sa aralin?",
+      "answer": "Limitadong pondo, kagamitan, pasilidad at pagkakataong magsanay",
+      "options": [
+        "Limitadong pondo, kagamitan, pasilidad at pagkakataong magsanay",
+        "Labing-dalawang buwan ng libreng pasilidad para sa lahat",
+        "Walang pangangailangang gabayan ang mga atleta",
+        "Pare-parehong sapat na kagamitan sa lahat ng lugar"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Paano makapagbibigay ng patas na pagkakataon kung kulang ang oras at kagamitan sa palakasan?",
+      "answer": "Maghanda ng makatarungang iskedyul at maglaan ng ligtas na suporta",
+      "options": [
+        "Maghanda ng makatarungang iskedyul at maglaan ng ligtas na suporta",
+        "Ilaan ang lahat ng kagamitan sa mga may sariling gamit",
+        "Piliin lamang ang matagal nang sumasali sa kompetisyon",
+        "Isara ang pagsasanay sa mga baguhan"
+      ],
+      "kind": "PAGSUSURI"
+    },
+    {
+      "q": "Ano ang ugnayan ng gender equality, inclusive education, ICT at isports sa pagkabansa?",
+      "answer": "Pinalalawak ng makatarungang oportunidad ang pakikilahok at pagkakaisa ng mamamayan",
+      "options": [
+        "Pinalalawak ng makatarungang oportunidad ang pakikilahok at pagkakaisa ng mamamayan",
+        "Ginagawang hindi mahalaga ang karapatan ng ibang pangkat",
+        "Nililimitahan sa iilang tao ang edukasyon at palakasan",
+        "Inaalis ang pangangailangan ng mga mamamayan sa lipunan"
+      ],
+      "kind": "PAGSUSURI"
+    }
+  ],
+  "final": [
+    {
+      "q": "May mag-aaral na mahusay mamuno ngunit hindi isinama sa pagpili dahil sa kasarian.  Aling hakbang ang higit na nakatutugon sa gender stereotype?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Pumili batay sa kakayahan at malinaw na pamantayan.",
+        "Pumili batay sa pangangailangan ng dating pangkat.",
+        "Pumili batay sa karanasan sa nakaraang paligsahan.",
+        "Pumili batay sa pagiging pamilyar sa mga kasapi."
+      ],
+      "answer": "Pumili batay sa kakayahan at malinaw na pamantayan."
+    },
+    {
+      "q": "Ang mag-aaral na gumagamit ng wheelchair ay hindi makarating sa silid dahil sa hagdan.  Aling hakbang ang higit na nagtataguyod ng inclusive education?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Magbigay ng materyal na masasagutan sa bahay.",
+        "Maglaan ng hiwalay na oras ng pagtuturo.",
+        "Maglaan ng aksesibleng silid at angkop na suporta.",
+        "Magbigay ng kopya ng talakayan matapos ang klase."
+      ],
+      "answer": "Maglaan ng aksesibleng silid at angkop na suporta."
+    },
+    {
+      "q": "May mag-aaral na walang internet sa bahay kaya hindi makapagpasa ng online na gawain.  Aling tugon ang direktang nakababawas sa digital divide?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Magbigay ng mas mahabang oras para sa online na pagpasa.",
+        "Maglaan ng offline na materyal at akses sa mga kagamitan.",
+        "Magdagdag ng video tutorial sa online learning platform.",
+        "Magtakda ng bagong oras ng online na talakayan."
+      ],
+      "answer": "Maglaan ng offline na materyal at akses sa mga kagamitan."
+    },
+    {
+      "q": "May balitang mabilis kumalat sa social media ngunit hindi malinaw ang pinagmulan nito.  Aling unang hakbang ang higit na makatutulong upang maiwasan ang misinformation?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Tukuyin kung gaano karami ang nagbahagi ng balita.",
+        "Basahin ang mga komento at reaksyon ng mga mambabasa.",
+        "Alamin kung kilala ng mga kaklase ang nagbahagi.",
+        "Suriin ang pinagmulan at ibang mapagkakatiwalaang sanggunian."
+      ],
+      "answer": "Suriin ang pinagmulan at ibang mapagkakatiwalaang sanggunian."
+    },
+    {
+      "q": "Marami ang gustong sumali sa palakasan ngunit limitado ang kagamitan at oras ng pagsasanay.  Aling plano ang higit na nagbibigay ng pantay na pagkakataon?",
+      "kind": "PAGTATAYA",
+      "options": [
+        "Magtakda ng oras ayon sa dating resulta ng paligsahan.",
+        "Maglaan ng patas na iskedyul at angkop na suporta.",
+        "Magtuon ng pagsasanay sa mga nakaranasang atleta.",
+        "Maglaan ng oras sa mga may sariling kagamitan."
+      ],
+      "answer": "Maglaan ng patas na iskedyul at angkop na suporta."
+    }
+  ]
+}
+};
+"use strict";
+const STORAGE="ap7_t3_w2_practice_2026_v1";
+const LETTERS=["A","B","C","D"];
+const ACCENTS=["#078d89","#306ba6","#ca7548","#6b69a8","#16826b"];
+const TINTS=["#e0f5f0","#e8f1fc","#fff0e6","#f2effc","#e2f4eb"];
+const DAYNAMES=["Unang Araw","Ikalawang Araw","Ikatlong Araw","Ikaapat na Araw","Ikalimang Araw"];
+const SYMBOLS=["◈","◉","◆","✺","✦"];
+const $=id=>document.getElementById(id);
+const escapeHtml=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let progressState=loadProgress(),active=null,timer=null,lastDay=null;
+function loadProgress(){try{const v=JSON.parse(localStorage.getItem(STORAGE));return v&&v.records? v : {name:"",records:{}}}catch{return{name:"",records:{}}}}
+function saveProgress(){try{localStorage.setItem(STORAGE,JSON.stringify(progressState))}catch{}}
+function shuffle(source){const a=source.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function clock(t){const n=Math.max(0,Math.floor(t));return String(Math.floor(n/60)).padStart(2,"0")+":"+String(n%60).padStart(2,"0")}
+function pct(n,total){return total?Math.round(n/total*100):0}
+function getRecord(day){return progressState.records[day]}
+function show(name){["home","quiz","result","dashboard"].forEach(id=>$(id).classList.toggle("hidden",id!==name));window.scrollTo(0,0)}
+function saveName(){progressState.name=$("studentName").value.trim();saveProgress()}
+function renderHome(){
+ $("dayCards").innerHTML=Object.entries(BANK).map(([key,d],i)=>{
+  const r=getRecord(key),total=d.practice.length+d.final.length;
+  const status=r?`Pinakamataas: <b>${r.best}%</b> · ${r.attempts} pagsubok`:'Wala pang naitalang pagsubok.';
+  const video=d.video?`<a class="action youtube" target="_blank" rel="noopener noreferrer" href="${escapeHtml(d.video)}">▶ YouTube Lesson</a>`:`<span class="action missing">◷ Video · ia-update</span>`;
+  return `<article class="lesson-card" style="--accent:${ACCENTS[i]};--tint:${TINTS[i]}"><div class="lesson-top"><span class="day-pill">${DAYNAMES[i]}</span><span class="day-symbol" aria-hidden="true">${SYMBOLS[i]}</span></div><h3>${escapeHtml(d.title)}</h3><p class="sub">${escapeHtml(d.subtitle)}</p><div class="lesson-actions">${video}<button type="button" class="action start" data-start="${key}">✎ Interactive Practice · ${total}</button></div><p class="small-status">${status}</p></article>`;
+ }).join("");
+}
+function begin(day,retryQuestions){
+ clearInterval(timer);const retry=Array.isArray(retryQuestions);const d=BANK[day];
+ const list=retry?retryQuestions:[...d.practice,...d.final];
+ active={day,mode:retry?"retry":"full",items:shuffle(list).map(q=>({...q,options:shuffle(q.options)})),index:0,score:0,wrong:[],started:Date.now(),itemStarted:Date.now(),answered:false};
+ lastDay=day;$("quizTitle").textContent=d.title;$("quizBadge").textContent=retry?"ULITIN ANG MALI":"INTERACTIVE PRACTICE";
+ show("quiz");renderQuestion();updateTimers();timer=setInterval(updateTimers,500);
+}
+function updateTimers(){if(!active)return;$("totalClock").textContent=clock((Date.now()-active.started)/1000);$("itemClock").textContent=clock((Date.now()-active.itemStarted)/1000)}
+function renderQuestion(){
+ const q=active.items[active.index];active.answered=false;active.itemStarted=Date.now();
+ $("itemCount").textContent=`${active.index+1} / ${active.items.length}`;
+ const per=pct(active.index,active.items.length);$("progressFill").style.width=per+"%";$("progressTrack").setAttribute("aria-valuenow",String(per));
+ $("questionKind").textContent=q.kind||"PAGSUSURI";$("questionText").textContent=q.q;
+ $("choices").innerHTML=q.options.map((v,i)=>`<button class="choice" type="button" data-option="${i}"><span class="letter">${LETTERS[i]}</span><span>${escapeHtml(v)}</span></button>`).join("");
+ $("feedback").textContent="";$("feedback").className="";$("nextWrap").classList.add("hidden");
+ $("nextBtn").textContent=active.index===active.items.length-1?"Tingnan ang Resulta →":"Susunod →";
+}
+function choose(index){
+ if(!active||active.answered||index<0||index>3)return;
+ const q=active.items[active.index],v=q.options[index],correct=v===q.answer;active.answered=true;
+ if(correct)active.score++;else active.wrong.push({...q,chosen:v});
+ $("choices").querySelectorAll("button.choice").forEach(b=>{b.disabled=true;const opt=q.options[Number(b.dataset.option)];if(opt===q.answer)b.classList.add("correct");else if(opt===v)b.classList.add("incorrect")});
+ $("feedback").className="feedback "+(correct?"good":"bad");
+ $("feedback").innerHTML=correct?"✓ Tama! Mahusay ang iyong pagsusuri!":`✗ Hindi tama. Ang tamang sagot ay <b>${escapeHtml(q.answer)}</b>.`;
+ $("nextWrap").classList.remove("hidden");$("nextBtn").focus({preventScroll:true});
+}
+function next(){if(!active||!active.answered)return;if(active.index+1>=active.items.length)finish();else{active.index++;renderQuestion()}}
+function finish(){
+ clearInterval(timer);const duration=(Date.now()-active.started)/1000,total=active.items.length,percent=pct(active.score,total);
+ if(active.mode==="full"){
+  const old=getRecord(active.day)||{attempts:0,best:0,totalScore:0,totalItems:0,time:0};
+  progressState.records[active.day]={attempts:old.attempts+1,best:Math.max(old.best,percent),latest:percent,latestScore:active.score,latestTotal:total,totalScore:old.totalScore+active.score,totalItems:old.totalItems+total,time:old.time+duration,lastDate:new Date().toISOString()};saveProgress();
+ }
+ $("resultTitle").textContent=BANK[active.day].title;$("resultScore").textContent=`${active.score} / ${total}`;$("resultPercent").textContent=percent+"% ang tama";$("resultTime").textContent="⏱ "+clock(duration);
+ $("resultMessage").textContent=percent===100?"Napakahusay! Lahat ng tanong ay nasagutan nang tama.":percent>=80?"Magaling! Balikan ang mga kailangang paghusayin.":"Patuloy na magsanay. Maaari mong ulitin ang mga maling sagot o kumuha ng bagong randomized attempt.";
+ $("wrongBtn").disabled=!active.wrong.length;
+ $("wrongAnswers").innerHTML=active.wrong.length?`<h3>Mga Kailangang Balikan (${active.wrong.length})</h3>`+active.wrong.map((q,i)=>`<div class="review-row"><strong>${i+1}. ${escapeHtml(q.q)}</strong><p>Napili: ${escapeHtml(q.chosen)}</p><p class="answer">Tamang sagot: <b>${escapeHtml(q.answer)}</b></p></div>`).join(""):'<p>Walang maling sagot sa pagtatayang ito.</p>';
+ renderHome();show("result");
+}
+function exit(){if(active&&!active.answered&&active.index>0&&!confirm("Babalik sa mga araw? Hindi mase-save ang hindi natapos na pagsubok."))return;clearInterval(timer);active=null;renderHome();show("home")}
+function dashboard(){
+ let attempts=0,time=0;$("dashName").textContent="Mag-aaral: "+(progressState.name||"Walang inilagay na pangalan");
+ $("dashRows").innerHTML=Object.entries(BANK).map(([day,d],i)=>{
+  const r=getRecord(day);if(r){attempts+=r.attempts;time+=r.time}
+  return `<tr><td><b>${DAYNAMES[i]}</b><div style="color:#6b8290;font-size:.74rem">${escapeHtml(d.title)}</div></td><td>Interactive Practice</td><td>${r?`${r.latestScore}/${r.latestTotal} (${r.latest}%)`:"—"}</td><td>${r?r.best+"%":"—"}</td><td>${r?r.attempts:0}</td><td>${r?pct(r.totalScore,r.totalItems)+"%":"—"}</td><td>${r?clock(r.time):"—"}</td><td><button class="action secondary" style="font-size:.76rem;padding:7px 10px" data-start="${day}">Simulan</button></td></tr>`;
+ }).join("");
+ $("dashSummary").innerHTML=`<div class="stat"><strong>${attempts}</strong><small>Kabuoang pagsubok</small></div><div class="stat"><strong>${clock(time)}</strong><small>Kabuoang oras</small></div><div class="stat"><strong>5</strong><small>Araw ng aralin</small></div>`;show("dashboard");
+}
+function downloadCSV(){
+ const rows=[["AP7 Term 3 Week 2","Progress"],["Mag-aaral",progressState.name||""],[],["Araw","Paksa","Uri","Latest","Best","Attempts","Average","Total Time"]];
+ Object.entries(BANK).forEach(([day,d],i)=>{const r=getRecord(day);rows.push([DAYNAMES[i],d.title,"Interactive Practice",r?`${r.latestScore}/${r.latestTotal} (${r.latest}%)`:"",r?r.best+"%":"",r?r.attempts:0,r?pct(r.totalScore,r.totalItems)+"%":"",r?clock(r.time):""])});
+ const csv="\ufeff"+rows.map(row=>row.map(v=>'"'+String(v??"").replace(/"/g,'""')+'"').join(",")).join("\r\n");
+ const blob=new Blob([csv],{type:"text/csv;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="AP7_Term3_Week2_Progress.csv";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
+}
+function reset(){if(!confirm("Tiyak na buburahin ang lahat ng progress sa browser na ito?"))return;progressState.records={};saveProgress();renderHome();dashboard()}
+document.addEventListener("click",e=>{
+ const ans=e.target.closest("[data-option]");if(ans){choose(Number(ans.dataset.option));return}
+ const start=e.target.closest("[data-start]");if(start){saveName();begin(start.dataset.start);return}
+});
+document.addEventListener("keydown",e=>{
+ if(!$("quiz").classList.contains("hidden")&&active&&!['INPUT','TEXTAREA'].includes(document.activeElement?.tagName)){
+  if(!active.answered&&/^[1-4]$/.test(e.key)){choose(Number(e.key)-1);e.preventDefault()}
+  else if(active.answered&&e.key==="Enter"){next();e.preventDefault()}
+ }
+});
+$("nextBtn").onclick=next;$("quitBtn").onclick=exit;
+$("dashboardNav").onclick=()=>{clearInterval(timer);active=null;saveName();dashboard()};
+$("dashHomeBtn").onclick=()=>{renderHome();show("home")};
+$("resultHomeBtn").onclick=()=>{renderHome();show("home")};
+$("brandHome").onclick=e=>{e.preventDefault();clearInterval(timer);active=null;renderHome();show("home")};
+$("againBtn").onclick=()=>begin(lastDay);
+$("wrongBtn").onclick=()=>{if(active?.wrong.length)begin(active.day,active.wrong)};
+$("downloadBtn").onclick=downloadCSV;$("resetBtn").onclick=reset;
+$("studentName").onchange=saveName;$("studentName").value=progressState.name||"";
+renderHome();
+</script>
+</body>
+</html>
